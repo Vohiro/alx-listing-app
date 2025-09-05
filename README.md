@@ -24,15 +24,15 @@ The goal is to create a listing page with reusable UI components and a clean pro
    ```
 
 2. Install dependencies:
-```bash
-npm install
-```
+    ```bash
+    npm install
+    ```
 
 3. Run the development server:
 
-```bash
-npm run dev
-```
+    ```bash
+    npm run dev
+    ```
 
 4. Open your browser at http://localhost:3000.
 
